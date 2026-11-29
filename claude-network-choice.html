@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "Claude 用哪个地区的线路：一份名单管网页、Claude Code 和 API | 登月VPN 技术笔记"
-description: "用 Claude 选日本或韩国线路：Anthropic 一份名单管网页、Claude Code 和 API，两地都在列，附运营商选线。"
+description: "用 Claude 选日本、韩国或美国线路：Anthropic 一份名单管网页、Claude Code 和 API，三地都在列，附运营商选线。"
 canonical: "https://dengyue.xyz/blog/claude-network-choice/"
 ---
 {% raw %}
 <h1>Claude 用哪个地区的线路：一份名单管网页、Claude Code 和 API</h1>
 <p class="note">本文原载于<a href="https://dengyue.xyz/blog/claude-network-choice/">登月VPN 博客</a>，内容与后续更新以原文为准。</p>
-<p><strong>用 Claude，选日本或韩国线路。</strong> Anthropic 用一份支持地区名单管全部 Claude 产品，这两个地区都在列（2026-10-11 核对），网页、Claude Code 和 API 用同一条线路即可。</p>
-<p>新加坡、台湾、美国也在名单里，香港不在。登月VPN 在日本、韩国都有按运营商分开的直连线路，下面按宽带直接给出推荐。</p>
+<p><strong>用 Claude，选日本、韩国或美国线路。</strong> Anthropic 用一份支持地区名单管全部 Claude 产品，这三个地区都在列（2026-10-24 核对），网页、Claude Code 和 API 用同一条线路即可。登月VPN 哪些线路可用 Claude，以官网 <a href="https://dengyue.xyz/ai">AI 页</a> 为准。</p>
+<p>新加坡、台湾也在名单里，香港不在。韩国选韩国家宽线路，日本选按运营商分开的直连线路，下面按宽带直接给出推荐。</p>
 <h3>按宽带直接选线路</h3>
 <table>
 <thead>
@@ -21,40 +21,40 @@ canonical: "https://dengyue.xyz/blog/claude-network-choice/"
 <tbody>
 <tr>
 <td>电信</td>
-<td>韩国【电信直连】01</td>
-<td>日本【电信直连】01</td>
+<td>韩国家宽线路（电信）</td>
+<td>日本直连线路（电信）</td>
 </tr>
 <tr>
 <td>联通</td>
-<td>韩国【联通直连】01</td>
-<td>日本【联通直连】01</td>
+<td>韩国家宽线路（联通）</td>
+<td>日本直连线路（联通）</td>
 </tr>
 <tr>
 <td>移动</td>
-<td>韩国【移动直连】01</td>
-<td>日本【移动直连】01</td>
+<td>韩国家宽线路（移动）</td>
+<td>日本直连线路（移动）</td>
 </tr>
 </tbody>
 </table>
-<p>账户和地区规则以平台为准，固定一个出口地区、少来回切换更稳。登月VPN 每条线路的出口 IP 固定，不在多个国家之间自动切换。</p>
-<p>登月VPN 的美国线路是日常上网线路，不承诺 AI 用途。</p>
+<p>韩国家宽线路的流量按 2 倍计。账户和地区规则以平台为准，固定一个出口地区、少来回切换更稳。登月VPN 每条线路的出口 IP 固定，不在多个国家之间自动切换。</p>
+<p>美国也在名单里，登月VPN 的美国线路同样可以用 Claude。日本、韩国离大陆更近，所以表里先列这两个。</p>
 <h3>一份名单管哪些产品</h3>
-<p>Anthropic 的 <a href="https://www.anthropic.com/supported-countries">Supported Regions Policy</a>（页面未标日期，2026-10-11 读取）开头写明，这份名单适用于：</p>
+<p>Anthropic 的 <a href="https://www.anthropic.com/supported-countries">Supported Regions Policy</a>（2026-10-24 读取，页面顶部标注生效日期 2026-11-12）开头写明，这份名单适用于：</p>
 <blockquote>
 <p>"our apps (such as Claude.ai, Claude Code, and Cowork), our API and developer platform, and Claude models offered through cloud platforms and authorized resellers"</p>
 </blockquote>
 <p>大意：网页和客户端（Claude.ai、Claude Code、Cowork）、API 和开发者平台，以及通过云平台和授权经销商提供的 Claude 模型。</p>
-<p>所以不管你是在网页上聊天、用 Claude Code 写代码，还是调 API，看的都是同一份名单。日本、新加坡、韩国（South Korea）、台湾、美国都在列。API 文档里的 <a href="https://platform.claude.com/docs/en/api/supported-regions">Supported regions</a> 页面里，这五个地区同样在列。</p>
+<p>所以不管你是在网页上聊天、用 Claude Code 写代码，还是调 API，看的都是同一份名单。日本、新加坡、韩国（South Korea）、台湾、美国都在列，香港不在。API 文档里的 <a href="https://platform.claude.com/docs/en/api/supported-regions">Supported regions</a> 页面里，这五个地区同样在列（2026-10-24 核对）。</p>
 <h3>订阅和 API 分开计费</h3>
 <p>Claude 帮助中心文章 <a href="https://support.claude.com/en/articles/9876003">9876003</a> 写道：</p>
 <blockquote>
 <p>"A paid Claude subscription enhances your chat experience, and the Claude API is billed separately."</p>
 </blockquote>
-<p>大意：付费订阅改善的是聊天体验，API 单独计费。同一段还写明 Max 和 Team 套餐每月含一定的 API 额度。网页聊天和 API 调用的更多区别，见 <a href="ai-web-api-difference.html">AI 网页能用就代表 API 能用吗</a>。</p>
+<p>大意：付费订阅改善的是聊天体验，API 单独计费。同一篇还写明 Claude Max 和 Team 套餐含每月的 API 额度（2026-10-24 核对）。网页聊天和 API 调用的更多区别，见 <a href="ai-web-api-difference.html">AI 网页能用就代表 API 能用吗</a>。</p>
 <h3>用 Claude Code，网络要求更高</h3>
 <p>Claude Code 一个任务可能跑很久。官方文档里写了默认 10 分钟的请求超时、断线重试次数，以及需要访问的一串域名。这意味着线路要撑得住长连接，晚高峰不能频繁卡顿。具体参数和自测方法写在 <a href="coding-tools-network.html">编程助手长时间工作，网络要满足哪些条件</a>。</p>
 <h3>「Claude 专用」要不要加钱</h3>
-<p>用 Claude 要看的是两件事：出口地区在 Anthropic 名单里，出口固定不乱跳。一条出口在名单内、IP 固定的普通线路就满足这两点。「Claude 专用」「Claude 稳定」这类标签怎么核对，见 <a href="ai-ip-marketing.html">「AI 专用节点」值得加钱吗</a>。</p>
+<p>用 Claude 要看的是两件事：出口地区在 Anthropic 名单里，出口固定不乱跳。一条出口在名单内、IP 固定的普通线路就满足这两点。「Claude 专用」「Claude 稳定」这类标签怎么核对，见 「AI 专用节点」值得加钱吗。</p>
 <h3>下一步</h3>
 <ul>
 <li>同时用 ChatGPT、Gemini：三家名单对照在 <a href="ai-tools-network-choice.html">ChatGPT、Claude、Gemini 选哪个出口地区</a>。</li>
