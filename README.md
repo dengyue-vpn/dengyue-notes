@@ -1,17 +1,22 @@
 # 登月VPN 技术笔记
 
-登月VPN 博客文章与免费工具目录：交易所按运营商选线路、VPN 选购方法、AI 工具出口地区选择与分流规则。每条是一个问题加一句结论，点进去看原文。
+登月VPN 博客文章、免费工具与公开实测目录：AI 出口与分流规则、韩日美家宽与高速线路选型、VPN 选购方法。每条是一个问题加一句结论，点进去看原文。
 
 - 原文与最新内容：https://dengyue.xyz/blog/
-- 免费工具：https://dengyue.xyz/tools/ai-rules
+- 免费工具（AI 分流规则生成器）：https://dengyue.xyz/tools/ai-rules
+- 开源自测脚本与分流规则（ai-route-bench）：https://github.com/dengyue-vpn/ai-route-bench
+- 晚高峰与 AI 平台公开实测：https://dengyue.xyz/measurements
+- AI 可用线路：https://dengyue.xyz/ai
+- 晚高峰稳定性自查：https://dengyue.xyz/stable
 - 官网：https://dengyue.xyz
 - 联系：support@dengyue.xyz
 
 登月VPN 是 2026 年 10 月 10 日开卖的新服务。价格、线路和规则以官网套餐页和下单时展示的为准。
 
-## 免费工具（1 项）
+## 免费工具与开源基准（2 项）
 
-- [AI 分流规则生成器](https://dengyue.xyz/tools/ai-rules)：免费生成 Clash、sing-box、Shadowrocket 的 AI 分流规则，ChatGPT、Claude、Gemini 走家宽节点，其余流量走普通节点。浏览器本地生成，无需登录。
+- [AI 分流规则生成器](https://dengyue.xyz/tools/ai-rules)：免费生成 Clash、sing-box、Shadowrocket 的 AI 分流规则，所选平台走家宽节点，其余流量走其他节点。浏览器本地生成，无需登录。
+- [ai-route-bench（开源自测脚本与分流规则）](https://github.com/dengyue-vpn/ai-route-bench)：Python 3 零依赖本地代理检测脚本，测试 Claude、Google AI API、Gemini、ChatGPT 地区识别与首字节延迟，附 Clash/sing-box/Shadowrocket 通用分流规则。
 
 ## 交易所与线路（21 篇）
 
